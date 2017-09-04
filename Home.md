@@ -1,5 +1,7 @@
 Welcome to the documentation wiki!
 
+Definition of done 
+
 - selain Chromen viimeisin versio
 
 - hyväksytyt (pull/merge request) lähdekoodit ovat versionhallinnassa masterissa 
