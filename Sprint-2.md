@@ -1,0 +1,8 @@
+- S3-service and Hbiernate/PostGreSQL database access to backend
+- mapping data to REST
+- First version of UI
+  - list all projects
+  - Add Project
+  - Update Project data
+  - And plans to project (file and metadata)
+  - update plan metadata and file  
